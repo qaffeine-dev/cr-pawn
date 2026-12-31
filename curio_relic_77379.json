@@ -135,6 +135,33 @@
     "area": "Greater Houston"
   },
   {
+    "item_id": "388137619",
+    "area": "Phoenix",
+    "is_new": true,
+    "category": "Handgun",
+    "subtype": "Revolver",
+    "make": "SMITH & WESSON",
+    "model": "10-5 (5\" Nickel)",
+    "caliber": ".38 Special",
+    "single_shot": false,
+    "action": "DA/SA Revolver (6-rd)",
+    "info_url": "https://en.wikipedia.org/wiki/Smith_%26_Wesson_Model_10",
+    "listing_url": "https://pawnmarketplace.com/item_detail/US-388137619",
+    "serial": "Check in store",
+    "price": 450.0,
+    "distance_mi": 7.8,
+    "cr_status": "Verify Date Code",
+    "style": "Commercial Vintage",
+    "est_year": "1962-1977",
+    "year_sort": 1970,
+    "buy_rating": "Top Pick",
+    "buy_score": 4.9,
+    "buy_reason": "Absolute gem at $450! Scarcer 5-inch nickel pinned-barrel S&W Model 10-5 in GOOD condition (normally $600\u2013$850+). Legendary K-frame trigger, ultra-reliable, cheap .38 Spl fun.",
+    "store_info": "SuperPawn \u00b7 5846 Camelback Rd, Glendale, AZ 85301 \u00b7 (623)-934-9555",
+    "store_address": "5846 Camelback Rd, Glendale, AZ 85301",
+    "notes": "Verified live Dec 30: S&W Model 10-5 (.38 SPL, chrome/nickel, 5\" barrel, good condition). Produced 1962\u20131977 \u2014 confirm serial D99xxxx or earlier (pre-1977) for C&R."
+  },
+  {
     "item_id": "394077362",
     "area": "Greater Austin",
     "is_new": false,
@@ -245,7 +272,7 @@
   {
     "item_id": "391977302",
     "area": "Phoenix",
-    "is_new": true,
+    "is_new": false,
     "category": "Rifle",
     "subtype": "Rifle",
     "make": "RUSSIAN (TULA/IZHEVSK)",
@@ -272,7 +299,7 @@
   {
     "item_id": "391713969",
     "area": "Tucson",
-    "is_new": true,
+    "is_new": false,
     "category": "Rifle",
     "subtype": "Rifle",
     "make": "REMINGTON",
@@ -1217,7 +1244,7 @@
   {
     "item_id": "389175617",
     "area": "El Paso",
-    "is_new": true,
+    "is_new": false,
     "category": "Rifle",
     "subtype": "Rifle",
     "make": "POLAND (RADOM)",
@@ -1514,7 +1541,7 @@
   {
     "item_id": "387091322",
     "area": "Greater Houston",
-    "is_new": true,
+    "is_new": false,
     "category": "Rifle",
     "subtype": "Rifle",
     "make": "MAUSER",
@@ -1568,7 +1595,7 @@
   {
     "item_id": "393529882",
     "area": "Phoenix",
-    "is_new": true,
+    "is_new": false,
     "category": "Rifle",
     "subtype": "Rifle",
     "make": "ZASTAVA (YUGO)",
@@ -1595,7 +1622,7 @@
   {
     "item_id": "395572993",
     "area": "Greater Austin",
-    "is_new": true,
+    "is_new": false,
     "category": "Rifle",
     "subtype": "Rifle",
     "make": "FABRICA DE ARMAS (LA CORUNA)",
@@ -1784,7 +1811,7 @@
   {
     "item_id": "396828284",
     "area": "Tucson",
-    "is_new": true,
+    "is_new": false,
     "category": "Rifle",
     "subtype": "Rifle",
     "make": "ENFIELD",
@@ -2702,7 +2729,7 @@
   {
     "item_id": "396280217",
     "area": "Phoenix",
-    "is_new": true,
+    "is_new": false,
     "category": "Rifle",
     "subtype": "Rifle",
     "make": "DWM (DEUTSCHE WAFFEN)",
@@ -3026,7 +3053,7 @@
   {
     "item_id": "394179719",
     "area": "Greater Austin",
-    "is_new": true,
+    "is_new": false,
     "category": "Rifle",
     "subtype": "Rifle",
     "make": "GIBBS RIFLE CO.",
@@ -3053,7 +3080,7 @@
   {
     "item_id": "391009359",
     "area": "Phoenix",
-    "is_new": true,
+    "is_new": false,
     "category": "Rifle",
     "subtype": "Rifle",
     "make": "PW ARMS (IMPORT)",
@@ -3080,7 +3107,7 @@
   {
     "item_id": "394020548",
     "area": "Tucson",
-    "is_new": true,
+    "is_new": false,
     "category": "Rifle",
     "subtype": "Rifle",
     "make": "MAUSER",
@@ -3134,7 +3161,7 @@
   {
     "item_id": "383711885",
     "area": "Phoenix",
-    "is_new": true,
+    "is_new": false,
     "category": "Rifle",
     "subtype": "Rifle",
     "make": "NATIONAL ORDNANCE",
@@ -3188,7 +3215,7 @@
   {
     "item_id": "392949926",
     "area": "Phoenix",
-    "is_new": true,
+    "is_new": false,
     "category": "Rifle",
     "subtype": "Rifle",
     "make": "NORINCO",
@@ -3215,7 +3242,7 @@
   {
     "item_id": "387238658",
     "area": "Greater Austin",
-    "is_new": true,
+    "is_new": false,
     "category": "Rifle",
     "subtype": "Rifle",
     "make": "LEE-ENFIELD",
@@ -3269,7 +3296,7 @@
   {
     "item_id": "393402061",
     "area": "Phoenix",
-    "is_new": true,
+    "is_new": false,
     "category": "Rifle",
     "subtype": "Rifle",
     "make": "UNIVERSAL (HIALEAH)",
@@ -3296,7 +3323,7 @@
   {
     "item_id": "396407753",
     "area": "Phoenix",
-    "is_new": true,
+    "is_new": false,
     "category": "Rifle",
     "subtype": "Rifle",
     "make": "REMINGTON",
